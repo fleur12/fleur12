@@ -40,8 +40,8 @@ I'm Sakshi, an MSc student in Big Data Analytics who likes building real, practi
 <!--PROJECTS_START-->
 | Project | About | Language | Updated |
 |---|---|---|---|
+| [**CRM-Data-Health-Assessment-using-Apache-Spark-Machine-Learning**](https://github.com/fleur12/CRM-Data-Health-Assessment-using-Apache-Spark-Machine-Learning) | CRM data quality, anomaly detection (Isolation Forest) and K-Means customer segmentation on 7,043 Telco records with PySpark | Jupyter Notebook | 18 Dec 2026 |
 | [**bioinformatics-journal**](https://github.com/fleur12/bioinformatics-journal) | Shire-themed interactive journal of 12 bioinformatics practicals with a live sequence aligner, BLAST tables, structure, pathway and phylogeny results | HTML | 18 Nov 2026 |
-| [**CRM-Data-Health-Assessment-using-Apache-Spark-Machine-Learning**](https://github.com/fleur12/CRM-Data-Health-Assessment-using-Apache-Spark-Machine-Learning) | CRM data quality, anomaly detection (Isolation Forest) and K-Means customer segmentation on 7,043 Telco records with PySpark | Jupyter Notebook | 12 Nov 2026 |
 | [**data-mining**](https://github.com/fleur12/data-mining) | 7 MSc practicals covering aggregation, PCA, feature selection, class imbalance and Apriori association rules | Python | 02 May 2026 |
 | [**basic-mongo-flask**](https://github.com/fleur12/basic-mongo-flask) | Full-stack Flask + MongoDB Atlas web app with live CRUD through HTML forms | HTML | 07 Oct 2025 |
 <!--PROJECTS_END-->
